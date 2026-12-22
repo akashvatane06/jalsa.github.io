@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import './OfferPopup.css';
+//import './OfferPopup.css';
 
 // Configuration: Change this image filename when you want to update the offer image
 // IMPORTANT: 
