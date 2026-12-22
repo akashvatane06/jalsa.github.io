@@ -60,12 +60,12 @@ const OfferPopup = () => {
                 {/* Offer Image Section */}
                 <div className="offer-image-section">
                     <img 
-                        src={`${import.meta.env.BASE_URL}images/offer/${encodeURIComponent(OFFER_IMAGE_FILENAME)}`}
+                        //src={`${import.meta.env.BASE_URL}images/offer/${encodeURIComponent(OFFER_IMAGE_FILENAME)}`}
                         alt="Jalsa New Year Offer"
                         className="offer-image"
                         onError={(e) => {
                             // Fallback if image doesn't load
-                            console.error('Offer image failed to load:', OFFER_IMAGE_FILENAME);
+                          //  console.error('Offer image failed to load:', OFFER_IMAGE_FILENAME);
                             e.target.style.display = 'none';
                         }}
                     />
