@@ -6,7 +6,7 @@ import './OfferPopup.css';
 // 1. Place new images in: public/images/offer/
 // 2. Use filenames WITHOUT spaces (e.g., "offer-2025-12-05.jpeg" instead of "WhatsApp Image 2025-12-05 at 12.44.37 PM.jpeg")
 // 3. Update this constant with the new filename
-const OFFER_IMAGE_FILENAME = 'WhatsApp Image 2025-12-07 at 2.41.33 PM.jpeg';
+// const OFFER_IMAGE_FILENAME = 'WhatsApp Image 2025-12-07 at 2.41.33 PM.jpeg';
 
 const OfferPopup = () => {
     const [isOpen, setIsOpen] = useState(false);
